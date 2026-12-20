@@ -20,6 +20,7 @@ else:
     print("ODD")
 ## Output
 Enter a number: 14
+
 EVEN
 ## Result
 <img width="920" height="409" alt="image" src="https://github.com/user-attachments/assets/2ffffbcd-0ce2-44e2-abd3-6bec63da17b5" />
