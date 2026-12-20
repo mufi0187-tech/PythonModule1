@@ -10,6 +10,23 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+```
+
+> **Source:** [`programs/string_literals.py`](programs/string_literals.py)
+
 ## Output
 
+```text
+Enter a string: Neil Armstrong stepped on the moon
+Neil Armstrong stepped on the moon
+```
+
+<img width="920" height="328" alt="image" src="https://github.com/user-attachments/assets/edc372e0-2314-4877-b1f4-e715a7e9eca8" />
+
+
 ## Result
+
+Thus, the Python program to read a string from the user and print it was executed successfully and the output was verified.
