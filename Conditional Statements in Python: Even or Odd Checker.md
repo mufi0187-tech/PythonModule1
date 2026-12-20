@@ -32,5 +32,9 @@ Source: programs/even_or_odd.py
 Enter a number: 14
 
 EVEN
+
+<img width="920" height="409" alt="image" src="https://github.com/user-attachments/assets/ea9ce3e3-d7f6-4b3c-b063-9cd89ff8798f" />
+
 ## Result
-<img width="920" height="409" alt="image" src="https://github.com/user-attachments/assets/2ffffbcd-0ce2-44e2-abd3-6bec63da17b5" />
+
+Thus, the Python program to check whether the given number is even or odd using `if...else` statements was executed successfully and the output was verified.
